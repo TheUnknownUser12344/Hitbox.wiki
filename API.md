@@ -1,26 +1,26 @@
 # Properties
 
-```lua
+```luau
 FrameRate: number | string
 ```
 **Speed Of The Detection.**
 _____________________________________
-```lua
+```luau
 Signal: Signal
 ```
 **Fires When Something Is Detected.**
 _____________________________________
-```lua
+```luau
 PlayerSignal: Signal
 ```
 **Fires When A Character Is Detected.**
 _____________________________________
-```lua
+```luau
 Parts: {BasePart}
 ```
 **The Parts To Create The Hitbox Out Of.**
 _____________________________________
-```luahttps://github.com/TheUnknownUser12344/Hitbox/wiki/_new
+```luau
 OverlapParams: OverlapParams
 ```
 **OverlapParams For GetPartInPart.**
@@ -28,13 +28,13 @@ _____________________________________
 
 # Methods
 
-```lua
+```luau
 Enable: (Time) -> void
 ```
 **Activates The Hitbox. After The Time Argument Has Passed It Will Disabled The Hitbox.**
 _____________________________________
 
-```lua
+```luau
 Disable: () -> void
 ```
 **Disables The Hitbox.**
