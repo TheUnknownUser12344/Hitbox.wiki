@@ -35,7 +35,7 @@ Enable: (Time) -> void
 _____________________________________
 
 ```lua
-Disable: (Time) -> void
+Disable: () -> void
 ```
 **Disables The Hitbox.**
 _____________________________________
