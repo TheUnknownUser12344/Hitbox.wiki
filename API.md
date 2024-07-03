@@ -26,7 +26,7 @@ OverlapParams: OverlapParams
 **OverlapParams For GetPartInPart.**
 _____________________________________
 
-## Methods
+# Methods
 
 ```lua
 Enable: (Time) -> void
