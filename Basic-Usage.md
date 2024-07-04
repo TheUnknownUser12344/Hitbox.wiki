@@ -27,3 +27,42 @@ Hitbox:Enable(5) -- Activate The Hitbox For 5 Seconds
 ```
 
 Done! Its that simple now you can easily create advanced systems just like that.
+___________________________________________________________________________
+
+# Repeat
+
+Making the hitbox repeat is very simple!
+
+First Define The Completed Signal.
+
+```luau
+hitbox.Completed:Connect(function()
+
+end)
+```
+
+Inside the signal all you got to do is enable the hitbox.
+
+```luau
+hitbox.Completed:Connect(function()
+   hitbox:Enable(5)
+end)
+```
+
+To initiate it, call Enable Again
+
+```luau
+hitbox:Enable(5)
+```
+
+Now you have a repeating hitbox!
+
+Full Code:
+
+```luau
+hitbox.Completed:Connect(function()
+   hitbox:Enable(5)
+end)
+
+hitbox:Enable(5)
+```
