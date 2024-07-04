@@ -1,3 +1,5 @@
+# Player Detection
+
 To start you want to create a new hitbox.
 
 ```luau
