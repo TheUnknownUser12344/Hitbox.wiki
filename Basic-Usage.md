@@ -16,7 +16,7 @@ Then you will set your signals and activate it.
 ```luau
 -- Set Signals
 
-hitbox.PlayerSignal:Connect(function(Character, PartThatWasHit)
+hitbox.PlayerEntered:Connect(function(Character, PartThatWasHit)
     print(`Hit Character {Character} and` .. ` {PartThatWasHit}`)
 end)
 
