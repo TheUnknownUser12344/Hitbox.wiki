@@ -33,9 +33,7 @@ _____________________________________
 ```luau
 Options: string
 ```
-**Currently Only One Option**
-
-**"Once": Disables The Hitbox After Hitting Anything Once.**
+**Sets The How The Hitbox Should Act.
 _____________________________________
 # Methods
 
