@@ -33,7 +33,7 @@ _____________________________________
 ```luau
 Options: string
 ```
-**Sets The How The Hitbox Should Act.
+**Sets The How The Hitbox Should Act.**
 _____________________________________
 # Methods
 
