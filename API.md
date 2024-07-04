@@ -42,7 +42,7 @@ _____________________________________
 ```luau
 Enable: (Time) -> void
 ```
-**Activates The Hitbox. After The Time Argument Has Passed It Will Disabled The Hitbox.**
+**Activates The Hitbox. After The Time Argument Has Passed It Will Disable The Hitbox.**
 _____________________________________
 
 ```luau
