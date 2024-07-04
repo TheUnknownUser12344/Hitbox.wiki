@@ -25,7 +25,18 @@ OverlapParams: OverlapParams
 ```
 **OverlapParams For GetPartInPart.**
 _____________________________________
+```luau
+Completed: Signal
+```
+**Fires When The Time Argument Of Enable Has Passed.**
+_____________________________________
+```luau
+Options: string
+```
+**Currently Only One Option**
 
+**"Once": Disables The Hitbox After Hitting Anything Once.**
+_____________________________________
 # Methods
 
 ```luau
@@ -38,4 +49,10 @@ _____________________________________
 Disable: () -> void
 ```
 **Disables The Hitbox.**
+_____________________________________
+
+```luau
+Destroy: () -> void
+```
+**Destroys The Hitbox.**
 _____________________________________
