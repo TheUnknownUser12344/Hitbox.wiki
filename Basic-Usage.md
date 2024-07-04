@@ -3,7 +3,7 @@
 To start you want to create a new hitbox.
 
 ```luau
-local HitTracker = require(_Path//To//HitTracker_)
+local HitTracker = require(_PathToHitTracker_)
 
 local Parts = {workspace.Part1, workspace.Part2}
 
