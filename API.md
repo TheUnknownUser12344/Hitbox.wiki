@@ -33,6 +33,8 @@ _____________________________________
 ```luau
 Options: string
 ```
+_This is Optional And Can Be Set To Nothing._
+
 **Sets The How The Hitbox Should Act.**
 _____________________________________
 # Methods
@@ -59,3 +61,4 @@ _____________________________________
 
 *  **"Once": Disables The Hitbox After Hitting Anything Once.**
 *  **"Wait": Yields The Current Script Until The Hitbox Has Hit Something. It Then Disables The Hitbox.**
+
