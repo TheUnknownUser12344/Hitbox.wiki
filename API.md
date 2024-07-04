@@ -54,3 +54,8 @@ Destroy: () -> void
 ```
 **Destroys The Hitbox.**
 _____________________________________
+
+# Options
+
+*  **"Once": Disables The Hitbox After Hitting Anything Once.**
+*  **"Wait": Yields The Current Script Until The Hitbox Has Hit Something.**
