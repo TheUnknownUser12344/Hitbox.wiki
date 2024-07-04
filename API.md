@@ -6,12 +6,12 @@ FrameRate: number | string
 **Speed Of The Detection.**
 _____________________________________
 ```luau
-Signal: Signal
+PartEntered: Signal
 ```
 **Fires When Something Is Detected. It has one argument which is the part that was detected.**
 _____________________________________
 ```luau
-PlayerSignal: Signal
+PlayerEntered: Signal
 ```
 **Fires When A Character Is Detected. It has two argument which is the character and part that was detected.**
 _____________________________________
