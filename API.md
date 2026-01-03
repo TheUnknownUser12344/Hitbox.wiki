@@ -57,6 +57,11 @@ Destroy: () -> void
 **Destroys The Hitbox.**
 _____________________________________
 
+```luau
+Cooldown: (Time: number) -> void
+```
+Disables the ability to Enable the hitbox for a certain amount of time. Calling the Disable method will stop the cooldown and reactivate the Enable method.
+
 # Options
 
 *  **"Once": Disables The Hitbox After Hitting Anything Once.**
