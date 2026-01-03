@@ -62,8 +62,13 @@ Cooldown: (number) -> void
 ```
 Disables the ability to Enable the hitbox for a certain amount of time. Calling the Disable method will stop the cooldown and reactivate the Enable method.
 
-# Options
+```luau
+Once: () -> void
+```
+Disables The Hitbox After Hitting Anything Once.
 
-*  **"Once": Disables The Hitbox After Hitting Anything Once.**
-*  **"Wait": Yields The Current Script Until The Hitbox Has Hit Something. It Then Disables The Hitbox.**
+```luau
+Wait: () -> void
+```
+Yields The Current Script Until The Hitbox Has Hit Something. It Then Disables The Hitbox.
 
