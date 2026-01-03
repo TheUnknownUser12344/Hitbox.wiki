@@ -30,12 +30,7 @@ Completed: Signal
 ```
 **Fires When The Time Argument Of Enable Has Passed.**
 _____________________________________
-```luau
-Options: string
-```
-_This is Optional And Can Be Set To Nothing._
 
-**Sets The How The Hitbox Should Act.**
 _____________________________________
 # Methods
 
