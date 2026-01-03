@@ -40,7 +40,7 @@ _____________________________________
 # Methods
 
 ```luau
-Enable: (Time) -> void
+Enable: (number) -> void
 ```
 **Activates The Hitbox. After The Time Argument Has Passed It Will Disable The Hitbox.**
 _____________________________________
@@ -58,7 +58,7 @@ Destroy: () -> void
 _____________________________________
 
 ```luau
-Cooldown: (Time: number) -> void
+Cooldown: (number) -> void
 ```
 Disables the ability to Enable the hitbox for a certain amount of time. Calling the Disable method will stop the cooldown and reactivate the Enable method.
 
