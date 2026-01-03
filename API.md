@@ -31,7 +31,6 @@ Completed: Signal
 **Fires When The Time Argument Of Enable Has Passed.**
 _____________________________________
 
-_____________________________________
 # Methods
 
 ```luau
